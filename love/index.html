@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valentine</title>
+
+<style>
+body{
+    background:#ff85b3;
+    font-family:Arial;
+    text-align:center;
+    padding-top:200px;
+}
+
+.box{
+    background:white;
+    width:300px;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    border: #ff2f6d 2px solid;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:20px;
+    font-size:18px;
+    margin:10px;
+    cursor:pointer;
+}
+
+.yes{background:#ff2f6d;color:white;}
+.no{background:#ccc;}
+
+img{
+    width:200px;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Will you be my Valentine? 💖</h2>
+
+<button class="yes" onclick="yes()">YES</button>
+<button class="no" onclick="no()">NO</button>
+
+<div id="show"></div>
+</div>
+
+<script>
+function no(){
+ document.getElementById("show").innerHTML=
+ '<img src="../gif/sad.gif">';
+}
+
+function yes(){
+ document.getElementById("show").innerHTML=
+ '<img src="../gif/hug.gif">';
+ setTimeout(()=>{ window.location.href="index1.html"; },2000);
+}
+</script>
+
+</body>
+</html>
